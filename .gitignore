@@ -1,3 +1,7 @@
+.vscode
+.vscode/*
+vipe_results_bak
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
